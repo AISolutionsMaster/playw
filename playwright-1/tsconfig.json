@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+      "esModuleInterop": true,
+      "resolveJsonModule": true,
+      "rootDir": "",
+      "baseUrl": ".", // Root directory for resolution
+      "paths": {
+        "#helper/*": ["helper/*"],
+        "#test/*": ["test/*"],
+        "#hooks/*": ["hooks/*"]
+      }
+    },
+    "include": ["test/**/*.ts", "helper/**/*.ts"]
+  }
